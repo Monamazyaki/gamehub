@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2b2d42, #8d99ae);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+}
+
+.menu {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.menu h1 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+  color: #ef233c;
+  text-shadow: 0 0 10px #d90429;
+}
+
+.menu button {
+  display: block;
+  margin: 15px auto;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #ef233c;
+  color: #fff;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s;
+}
+
+#snakeGame {
+  display: block;
+  margin: 15px auto;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #00ff88;
+  color: #000;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s;
+}
+
+#mainMenu {
+  display: block;
+  margin: 15px auto;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #00f5d4;
+  color: #003446;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.menu button:hover {
+  transform: scale(1.1);
+  background: #ef233c;
+}
+
+.menu p {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
