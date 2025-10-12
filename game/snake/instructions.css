@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+}
+
+.instructions-box {
+  max-width: 600px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.instructions-box h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #00ff88;
+  text-shadow: 0 0 10px #00ff88;
+}
+
+.instructions-box h1::before {
+  content: " ";
+  display: block;
+  margin: -15px 110px -62px 110px;
+  padding: 2px;
+  width: 260px;
+  height: 60px;
+  background: transparent;
+  border: 2px solid #00ff88;
+  border-radius: 15px;
+}
+
+.instructions-box h1::after {
+  content: " ";
+  display: block;
+  margin: -62px 105px 25px 105px;
+  padding: 2px;
+  width: 260px;
+  height: 60px;
+  background: transparent;
+  border: 2px solid #00ff88;
+  border-radius: 15px;
+}
+
+.instructions-box ul {
+  text-align: left;
+  margin: 20px auto;
+  padding: 0;
+  list-style: none;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+.instructions-box ul li::before {
+  content: "🟢  ";
+}
+
+.instructions-box button {
+  margin-top: 30px;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #00ff88;
+  color: #000;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.instructions-box button:hover {
+  transform: scale(1.1);
+  background: #00cc66;
+}
