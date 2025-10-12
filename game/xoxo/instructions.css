@@ -1,0 +1,58 @@
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #2b2d42, #8d99ae);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #ef233c;
+    }
+
+    .instructions-box {
+      max-width: 600px;
+      text-align: center;
+      background: rgba(43, 45, 66, 0.8);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .instructions-box h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #ef233c;
+      text-shadow: 0 0 8px #d90429;
+    }
+
+    .instructions-box ul {
+      text-align: left;
+      margin: 20px auto;
+      padding: 0;
+      list-style: none;
+      line-height: 1.8;
+      font-size: 1.1rem;
+      color: #f5f5f5;
+    }
+
+    .instructions-box ul li::before {
+      content: "⭕ ";
+    }
+
+    .instructions-box button {
+      margin-top: 30px;
+      padding: 12px 30px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #ef233c;
+      color: #fff;
+      font-weight: bold;
+      transition: transform 0.2s, background 0.3s;
+    }
+
+    .instructions-box button:hover {
+      transform: scale(1.1);
+      background: #d90429;
+    }
